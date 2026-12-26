@@ -1,0 +1,4 @@
+# Optional: only needed when LLM_PROVIDER is "anthropic" or "openai" (or EMBEDDING_BACKEND=openai).
+# The default LLM_PROVIDER=mock and EMBEDDING_BACKEND=hash work with zero API keys or extra packages.
+openai>=1.50
+anthropic>=0.40
