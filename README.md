@@ -10,21 +10,6 @@ Built with **Django REST Framework · React 18 · Vite · JWT · Hybrid RAG · T
 
 ---
 
-## How the Two Original Projects Were Combined
-
-| Capability | Original `ResolveIQ` | Original `ai-support-agent` | **Unified `ResolveIQ`** |
-|---|---|---|---|
-| **UI / Design** | Dark-sidebar SaaS dashboard, Tickets, KB, Approvals, Logs | 3-column Chat studio, Orders panel, Trace viewer, Admin tabs | Unified dark-sidebar SaaS platform with lazy-loaded routes & Chat Studio |
-| **Authentication** | JWT (SimpleJWT + auto-refresh) | Token auth + login throttling | **JWT + auto-refresh + login/chat throttling + user registration** |
-| **Store / Orders** | None | `Product`, `Order`, `OrderItem` (8 demo orders) | Full `store` app with customer isolation & staff order overview |
-| **Tickets & Triage** | Ticket CRUD + category/priority/sentiment classification | Simple `OPEN`/`RESOLVED` tickets | Unified `Ticket` with order link, triage classifier, `ask-ai`, & resolution |
-| **Human Approvals** | Escalation `Approval` queue | Financial `RefundRequest` queue | **Both queues**: deterministic refund approvals + ticket escalation approvals |
-| **RAG Engine** | UI-managed `KnowledgeDocument` + basic TF-IDF | Markdown policies + hashed IDF numpy index | **Unified Hybrid RAG** indexing both Markdown files & live UI-managed KB docs |
-| **AI Agent** | Linear 4-step pipeline | 5-tool plain-Python ReAct loop | **6-tool plain-Python ReAct loop** + auto fallback hand-off |
-| **LLM Providers** | OpenAI-compatible (`LLM_BASE_URL`) | `mock`, `openai`, `anthropic` | **`mock`, `openai` (incl. Groq/Ollama/etc.), and `anthropic`** |
-| **Observability** | Simple `AgentLog` list | Rich step trace & transcripts | Unified `AgentLog` + Conversation Transcripts + Latency/Tool Telemetry |
-| **Evaluation & Tests** | 4 tests | 70+ tests + 28 eval scenarios | Automated tests across rules, RAG, agent, API, security + **31-scenario `run_eval`** |
-
 ---
 
 ## Quick Start (Zero API Keys Required)
